@@ -1,0 +1,1256 @@
+{
+ "title": "Guwahati to Tawang, and back",
+ "title_html": "Guwahati to Tawang,<br>and back",
+ "eyebrow": "North East India · Winter 2026",
+ "dates_label": "18–29 December 2026",
+ "file_name": "North East Trip Itinerary",
+ "region_noun": "states",
+ "regions": {
+  "assam": {
+   "name": "Assam",
+   "color": "#2c7a57"
+  },
+  "megh": {
+   "name": "Meghalaya",
+   "color": "#1c79a3"
+  },
+  "arun": {
+   "name": "Arunachal Pradesh",
+   "color": "#a3323f"
+  }
+ },
+ "sunset": "16:30",
+ "window": [
+  "05:00",
+  "21:00"
+ ],
+ "speeds": {
+  "default": 30,
+  "highway": 45,
+  "hill": 28,
+  "mountain": 26,
+  "track": 20
+ },
+ "hero": {
+  "photo": "hero",
+  "caption": "Tawang Monastery, Arunachal Pradesh"
+ },
+ "closing": {
+  "photo": "snow",
+  "caption": "Near Bum La Pass, Arunachal Pradesh"
+ },
+ "transport": {
+  "title": "Flights · IndiGo · Economy",
+  "ref_label": "PNR",
+  "ref": "ABC123",
+  "legs": [
+   {
+    "tag": "Outbound",
+    "date": "Fri 18 Dec",
+    "carrier": "IndiGo",
+    "no": "6E 972",
+    "from": "Hyderabad",
+    "from_code": "HYD",
+    "from_sub": "Rajiv Gandhi International",
+    "dep": "08:15",
+    "to": "Guwahati",
+    "to_code": "GAU",
+    "to_sub": "LGB International, Terminal 2",
+    "arr": "10:45",
+    "duration": "Non-stop · 2 h 30"
+   },
+   {
+    "tag": "Return",
+    "date": "Tue 29 Dec",
+    "carrier": "IndiGo",
+    "no": "6E 565",
+    "from": "Guwahati",
+    "from_code": "GAU",
+    "from_sub": "LGB International, Terminal 2",
+    "dep": "11:20",
+    "to": "Hyderabad",
+    "to_code": "HYD",
+    "to_sub": "Rajiv Gandhi International",
+    "arr": "14:20",
+    "duration": "Non-stop · 3 h"
+   }
+  ],
+  "lines": [
+   [
+    "Travellers",
+    "Asha Rao · Ravi Rao · Meera Nair"
+   ],
+   [
+    "Baggage, each adult",
+    "7 kg cabin · 15 kg check-in, one piece each"
+   ]
+  ]
+ },
+ "route": [
+  {
+   "place": "Guwahati",
+   "region": "assam",
+   "nights": 1,
+   "dates": "18 Dec"
+  },
+  {
+   "place": "Shillong",
+   "region": "megh",
+   "nights": 2,
+   "dates": "19, 20 Dec"
+  },
+  {
+   "place": "Guwahati",
+   "region": "assam",
+   "nights": 1,
+   "dates": "21 Dec"
+  },
+  {
+   "place": "Kaziranga",
+   "region": "assam",
+   "nights": 1,
+   "dates": "22 Dec"
+  },
+  {
+   "place": "Tenga Valley",
+   "region": "arun",
+   "nights": 1,
+   "dates": "23 Dec"
+  },
+  {
+   "place": "Tawang",
+   "region": "arun",
+   "nights": 3,
+   "dates": "24, 25, 26 Dec"
+  },
+  {
+   "place": "Tenga Valley",
+   "region": "arun",
+   "nights": 1,
+   "dates": "27 Dec"
+  },
+  {
+   "place": "Guwahati",
+   "region": "assam",
+   "nights": 1,
+   "dates": "28 Dec"
+  }
+ ],
+ "route_end": {
+  "place": "Hyderabad",
+  "dates": "29 Dec",
+  "icon": "plane"
+ },
+ "stays": [
+  {
+   "place": "Guwahati",
+   "region": "assam",
+   "nights": 3,
+   "dates": "18, 21, 28 Dec"
+  },
+  {
+   "place": "Shillong",
+   "region": "megh",
+   "nights": 2,
+   "dates": "19, 20 Dec"
+  },
+  {
+   "place": "Kaziranga",
+   "region": "assam",
+   "nights": 1,
+   "dates": "22 Dec"
+  },
+  {
+   "place": "Tenga Valley",
+   "region": "arun",
+   "nights": 2,
+   "dates": "23, 27 Dec"
+  },
+  {
+   "place": "Tawang",
+   "region": "arun",
+   "nights": 3,
+   "dates": "24, 25, 26 Dec"
+  }
+ ],
+ "highs": [
+  {
+   "value": "4,170",
+   "unit": "m",
+   "label": "Sela Pass · 24 and 27 Dec"
+  },
+  {
+   "value": "3,050",
+   "unit": "m",
+   "label": "Tawang · three nights"
+  },
+  {
+   "value": "4,600",
+   "unit": "m",
+   "label": "Bum La Pass, roughly · 26 Dec"
+  }
+ ],
+ "checks": [
+  [
+   "Bum La in December",
+   "The pass is often shut by snow in winter. Ask in Tawang on the 25th, when the permit is arranged through the Deputy Commissioner's office and the army. If it is shut, the 26th is a free day in Tawang."
+  ],
+  [
+   "Inner Line Permit",
+   "Every traveller needs one for Arunachal Pradesh, 23 to 28 Dec. It is checked at Bhalukpong. Carry prints and photo ID."
+  ],
+  [
+   "Kamakhya Temple",
+   "Shut from about 13:00 to 14:30; the afternoon darshan runs to about 17:30. The queue can take longer than the two hours planned."
+  ],
+  [
+   "Umananda ferry",
+   "Sources put the last boat anywhere between 16:00 and 18:00. This plan is back on the bank by 14:40. Ask at the ghat counter."
+  ],
+  [
+   "Kaziranga safaris",
+   "Slots vary by source: mornings start 07:00 to 07:30, afternoons 13:00 to 14:00. Book both rides ahead and use the times on your booking."
+  ],
+  [
+   "Winter Tales Festival",
+   "Runs 17 to 19 Dec at Ward's Lake, so the 19th is the last day. Daily hours were not published when this was made."
+  ],
+  [
+   "Sela Pass",
+   "Snow or ice can close the pass road. The Sela Tunnel is the fallback, and it skips the pass and the lake."
+  ],
+  [
+   "Daylight",
+   "The sun sets around 16:30. Three drives end after dark: 20 Dec (with Krang Suri), 23 Dec and 27 Dec."
+  ],
+  [
+   "Hotels",
+   "Not booked into this plan. Times assume central hotels: Paltan Bazaar, Police Bazar, Kohora, Tenga and Tawang town."
+  ]
+ ],
+ "method": "Distances are measured along the road. Drive times use steady speeds for each kind of road: about 45 km/h on Assam highways, 35 to 38 on the Guwahati to Shillong road, 28 to 30 in the Meghalaya hills, 26 to 28 in Arunachal and 20 on the Bum La road. Figures marked \"about\" are estimates, because the map does not route those stretches.",
+ "map": {
+  "bounds": [
+   91.02,
+   24.98,
+   93.8,
+   27.86
+  ],
+  "scale_km": 50,
+  "scale_at": [
+   92.75,
+   25.2
+  ],
+  "return_label": "Road back, 28 Dec",
+  "legs": [
+   {
+    "from": "TEN",
+    "to": "GUW",
+    "style": "return",
+    "region": "assam"
+   },
+   {
+    "from": "GUW",
+    "to": "SHL",
+    "region": "megh"
+   },
+   {
+    "from": "SHL",
+    "to": "DAW",
+    "region": "megh"
+   },
+   {
+    "from": "GUW",
+    "to": "KAZ",
+    "region": "assam"
+   },
+   {
+    "from": "KAZ",
+    "to": "BHA",
+    "region": "assam"
+   },
+   {
+    "from": "BHA",
+    "to": "TEN",
+    "region": "arun"
+   },
+   {
+    "from": "TEN",
+    "to": "SEL",
+    "region": "arun"
+   },
+   {
+    "from": "SEL",
+    "to": "TAW",
+    "region": "arun"
+   },
+   {
+    "from": "TAW",
+    "to": "PTT",
+    "region": "arun"
+   },
+   {
+    "from": "PTT",
+    "to": "BUM",
+    "region": "arun",
+    "style": "dash",
+    "straight": true
+   }
+  ],
+  "nodes": [
+   {
+    "at": "GUW",
+    "label": "Guwahati",
+    "region": "assam",
+    "nights": 3,
+    "dx": -4,
+    "dy": -3.2,
+    "anchor": "end"
+   },
+   {
+    "at": "SHL",
+    "label": "Shillong",
+    "region": "megh",
+    "nights": 2,
+    "dx": 4,
+    "dy": 0.3
+   },
+   {
+    "at": "KAZ",
+    "label": "Kaziranga",
+    "region": "assam",
+    "nights": 1,
+    "dx": -1,
+    "dy": 6,
+    "anchor": "middle"
+   },
+   {
+    "at": "TEN",
+    "label": "Tenga Valley",
+    "region": "arun",
+    "nights": 2,
+    "dx": -4.4,
+    "dy": -0.4,
+    "anchor": "end"
+   },
+   {
+    "at": "TAW",
+    "label": "Tawang",
+    "region": "arun",
+    "nights": 3,
+    "dx": -4,
+    "dy": 2.6,
+    "anchor": "end"
+   },
+   {
+    "at": "DAW",
+    "label": "Dawki",
+    "region": "megh",
+    "dx": 2.2,
+    "dy": 3.2
+   },
+   {
+    "at": "SEL",
+    "label": "Sela Pass",
+    "region": "arun",
+    "dx": 2.2,
+    "dy": -1.2
+   },
+   {
+    "at": "BUM",
+    "label": "Bum La",
+    "region": "arun",
+    "dx": 2.2,
+    "dy": 0.2
+   },
+   {
+    "at": "DIR",
+    "label": "Dirang",
+    "region": "arun",
+    "dx": 2.2,
+    "dy": -1.4
+   },
+   {
+    "at": "TEZ",
+    "label": "Tezpur",
+    "region": "assam",
+    "dx": -2.4,
+    "dy": -1.2,
+    "anchor": "end"
+   }
+  ],
+  "context": [
+   {
+    "lon": 91.42,
+    "lat": 27.12,
+    "text": "BHUTAN"
+   },
+   {
+    "lon": 92.55,
+    "lat": 27.8,
+    "text": "TIBET"
+   },
+   {
+    "lon": 91.6,
+    "lat": 25.04,
+    "text": "BANGLADESH"
+   },
+   {
+    "lon": 93.0,
+    "lat": 26.2,
+    "text": "ASSAM"
+   },
+   {
+    "lon": 91.42,
+    "lat": 25.5,
+    "text": "MEGHALAYA"
+   },
+   {
+    "lon": 93.05,
+    "lat": 27.45,
+    "text": "ARUNACHAL"
+   }
+  ]
+ },
+ "share": {
+  "title": "Our North East trip",
+  "eyebrow": "Asha, Ravi and Meera · Winter 2026",
+  "box": {
+   "title": "When we are in Assam",
+   "region": "assam",
+   "items": [
+    {
+     "when": "Fri 18 Dec",
+     "where": "Guwahati",
+     "text": "We land at 10:45. Kamakhya Temple in the afternoon. Free from about 17:30."
+    },
+    {
+     "when": "Mon 21 Dec",
+     "where": "Guwahati",
+     "text": "Back from Shillong by about 10:45. Umananda Temple at midday. Free from about 17:30."
+    },
+    {
+     "when": "Tue 22 and Wed 23 Dec",
+     "where": "Kaziranga",
+     "text": "We arrive about noon on the 22nd and leave about 11:00 on the 23rd."
+    },
+    {
+     "when": "Mon 28 Dec",
+     "where": "Guwahati",
+     "text": "Back from Arunachal by about 15:30. The evening is free."
+    },
+    {
+     "when": "Tue 29 Dec",
+     "where": "Guwahati",
+     "text": "We leave for the airport at 08:00. The flight is at 11:20."
+    }
+   ]
+  }
+ },
+ "photos": {
+  "bomdila": {
+   "commons": "File:Bomdila monastery (Gentse Gaden Rabgye Ling).jpg",
+   "position": "50% 45%"
+  },
+  "brahma": {
+   "commons": "File:Guwahati-city-02.jpg"
+  },
+  "buddha": {
+   "commons": "File:The Giant Buddha Statue of Tawang.jpg",
+   "position": "50% 22%"
+  },
+  "bumla": {
+   "commons": "File:Mountain range near Bum La Pass, Tawang, Arunachal Pradesh, India.jpg"
+  },
+  "dawki": {
+   "commons": "File:The Umngot River Boating at Dawki.jpg"
+  },
+  "dbridge": {
+   "commons": "File:Dawki Bridge and Umngot River.jpg",
+   "position": "50% 40%"
+  },
+  "dirang": {
+   "commons": "File:Thupsung Dhargye Ling buddhist temple, Dirang, AP.jpg"
+  },
+  "dukhang": {
+   "commons": "File:Main temple (Dukhang) of Tawang monastery with Buddha image in a lotus position.jpg"
+  },
+  "eleph": {
+   "commons": "File:A herd of Elephants inside the Kaziranga National Park.jpg"
+  },
+  "hero": {
+   "commons": "File:Tawang Monastery (Tibetan Buddhist).jpg",
+   "position": "50% 42%"
+  },
+  "jeep": {
+   "commons": "File:Jeep Safari Kaziranga, Central Zone (Kohara).jpg",
+   "position": "45% 70%"
+  },
+  "kamakhya": {
+   "commons": "File:The Kamakhya Temple, Guwahati, Assam.jpg",
+   "position": "55% 60%"
+  },
+  "krangsuri": {
+   "commons": "File:Near Krang Suri Waterfall.jpg"
+  },
+  "laitlum": {
+   "commons": "File:Laitlum Canyon (4).jpg",
+   "position": "50% 35%"
+  },
+  "nuranang": {
+   "commons": "File:Nuranang Waterfall.jpg",
+   "position": "72% 50%"
+  },
+  "pttso": {
+   "commons": "File:PT Tso, Tawang, India.jpg"
+  },
+  "rhino": {
+   "commons": "File:Indian rhinoceros in Kaziranga National Park March 2025 by Tisha Mukherjee 13.jpg"
+  },
+  "sangetsar": {
+   "commons": "File:Sangestar Tso, Tawang, Arunachal Pradesh, India.jpg"
+  },
+  "sangti": {
+   "commons": "File:Sangti river.jpg"
+  },
+  "sela": {
+   "commons": "File:Sela lake.jpg"
+  },
+  "snow": {
+   "commons": "File:Bomla pass in ARUNACHAL PRADESH.jpg",
+   "position": "50% 60%"
+  },
+  "sunset": {
+   "commons": "File:Sunset in Guwahati.JPG",
+   "position": "25% 55%"
+  },
+  "tawang": {
+   "commons": "File:Exterior view of the Tawang Monastery.jpg",
+   "position": "50% 60%"
+  },
+  "umananda": {
+   "commons": "File:Umananda Temple in Peacock Island, Guwahati 03.jpg",
+   "position": "50% 30%"
+  },
+  "umiam": {
+   "commons": "File:Umiam Lake, Shillong, Meghalaya.jpg"
+  }
+ },
+ "days": [
+  {
+   "date": "2026-12-18",
+   "region": "assam",
+   "head": "Hyderabad to Guwahati",
+   "start": "10:45",
+   "first": {
+    "place": "Guwahati airport",
+    "note": "Flight 6E 972 lands 10:45 · bags and exit",
+    "stay": 30,
+    "buffer": 15
+   },
+   "stops": [
+    {
+     "place": "Hotel, Guwahati",
+     "note": "Check in and lunch",
+     "km": 27.0,
+     "approx": true,
+     "speed": 30,
+     "stay": 75,
+     "buffer": 15
+    },
+    {
+     "place": "Kamakhya Temple",
+     "note": "Darshan reopens about 14:30, to about 17:30",
+     "km": 8.0,
+     "speed": 16,
+     "stay": 120,
+     "buffer": 30
+    },
+    {
+     "place": "Hotel, Guwahati",
+     "km": 8.5,
+     "speed": 17
+    }
+   ],
+   "night": "Guwahati",
+   "photos": [
+    {
+     "key": "kamakhya",
+     "caption": "Kamakhya Temple"
+    }
+   ],
+   "share_head": "Fly in to Guwahati",
+   "summary": "Kamakhya Temple"
+  },
+  {
+   "date": "2026-12-19",
+   "region": "megh",
+   "head": "Guwahati to Shillong",
+   "start": "06:30",
+   "first": {
+    "place": "Leave hotel, Guwahati"
+   },
+   "stops": [
+    {
+     "place": "Umiam Lake",
+     "note": "View point on the highway",
+     "km": 85.0,
+     "speed": 38,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Laitlum Canyon",
+     "note": "Clearest before noon",
+     "km": 34.5,
+     "speed": 25,
+     "stay": 60,
+     "buffer": 15
+    },
+    {
+     "place": "Lunch stop near Laitlum",
+     "km": 5.0,
+     "speed": 20,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Mawkdok Dympep Valley View Point",
+     "km": 22.0,
+     "speed": 28,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Shillong",
+     "note": "Check in and freshen up",
+     "km": 37.0,
+     "speed": 28,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Winter Tales Festival",
+     "note": "Ward's Lake · 19 Dec is its last day",
+     "km": 1.0,
+     "minutes": 10,
+     "stay": 135,
+     "buffer": 20
+    },
+    {
+     "place": "Hotel, Shillong",
+     "km": 1.0,
+     "minutes": 10
+    }
+   ],
+   "night": "Shillong",
+   "photos": [
+    {
+     "key": "umiam",
+     "caption": "Umiam Lake"
+    },
+    {
+     "key": "laitlum",
+     "caption": "Laitlum Canyon"
+    }
+   ],
+   "share_head": "Guwahati to Shillong",
+   "summary": "Umiam Lake · Laitlum Canyon · Mawkdok view point · Winter Tales Festival"
+  },
+  {
+   "date": "2026-12-20",
+   "region": "megh",
+   "head": "Dawki day trip",
+   "start": "06:00",
+   "first": {
+    "place": "Leave hotel, Shillong"
+   },
+   "stops": [
+    {
+     "place": "Dawki · Umngot River boating",
+     "note": "Boats run until about 16:00",
+     "km": 79.5,
+     "speed": 30,
+     "stay": 60,
+     "buffer": 15
+    },
+    {
+     "place": "Dawki Suspension Bridge",
+     "km": 0.5,
+     "minutes": 5,
+     "stay": 20,
+     "buffer": 10
+    },
+    {
+     "place": "Shnongpdeng",
+     "km": 7.9,
+     "speed": 19,
+     "stay": 75,
+     "buffer": 15
+    },
+    {
+     "place": "Lunch at Shnongpdeng",
+     "km": 0.0,
+     "minutes": 0,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Krang Suri Waterfalls",
+     "note": "Closes about 17:00 · skip it and reach Shillong by 16:20",
+     "km": 30.1,
+     "speed": 28,
+     "stay": 75,
+     "buffer": 15,
+     "optional": true
+    },
+    {
+     "place": "Hotel, Shillong",
+     "km": 85.2,
+     "speed": 30
+    }
+   ],
+   "night": "Shillong",
+   "photos": [
+    {
+     "key": "dawki",
+     "caption": "Umngot River, Dawki"
+    },
+    {
+     "key": "dbridge",
+     "caption": "Dawki Suspension Bridge",
+     "extra": true
+    },
+    {
+     "key": "krangsuri",
+     "caption": "Krang Suri Waterfalls",
+     "optional": true
+    }
+   ],
+   "share_head": "Dawki day trip",
+   "summary": "Umngot River boating · Dawki bridge · Shnongpdeng · Krang Suri Waterfalls (optional)"
+  },
+  {
+   "date": "2026-12-21",
+   "region": "assam",
+   "head": "Shillong to Guwahati",
+   "start": "08:00",
+   "first": {
+    "place": "Leave hotel, Shillong"
+   },
+   "stops": [
+    {
+     "place": "Hotel, Guwahati",
+     "note": "Check in and early lunch",
+     "km": 97.0,
+     "speed": 35,
+     "stay": 75,
+     "buffer": 15
+    },
+    {
+     "place": "Umananda Temple",
+     "note": "Ferry from Kachari or Uzan Bazar ghat, both ways included",
+     "km": 1.6,
+     "minutes": 10,
+     "stay": 105,
+     "buffer": 30
+    },
+    {
+     "place": "Guwahati local sightseeing",
+     "note": "Your pick",
+     "km": 3.0,
+     "minutes": 15,
+     "stay": 120,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Guwahati",
+     "km": 3.0,
+     "minutes": 15
+    }
+   ],
+   "night": "Guwahati",
+   "photos": [
+    {
+     "key": "umananda",
+     "caption": "Umananda Temple"
+    },
+    {
+     "key": "brahma",
+     "caption": "Brahmaputra, Guwahati"
+    }
+   ],
+   "share_head": "Shillong to Guwahati",
+   "summary": "Umananda Temple · Guwahati sightseeing"
+  },
+  {
+   "date": "2026-12-22",
+   "region": "assam",
+   "head": "Guwahati to Kaziranga",
+   "start": "06:30",
+   "first": {
+    "place": "Leave hotel, Guwahati"
+   },
+   "stops": [
+    {
+     "place": "Breakfast stop, Nagaon",
+     "km": 120.0,
+     "speed": 45,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Kaziranga",
+     "note": "Check in and lunch · Kohora assumed",
+     "km": 96.0,
+     "speed": 48,
+     "stay": 50,
+     "buffer": 15
+    },
+    {
+     "place": "Kaziranga afternoon safari",
+     "note": "Report at the gate, ride about 13:30 to 15:30",
+     "km": 2.0,
+     "minutes": 10,
+     "stay": 140,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Kaziranga",
+     "km": 2.0,
+     "minutes": 10
+    }
+   ],
+   "night": "Kaziranga",
+   "photos": [
+    {
+     "key": "rhino",
+     "caption": "One-horned rhinoceros, Kaziranga"
+    },
+    {
+     "key": "eleph",
+     "caption": "Elephants, Kaziranga",
+     "extra": true
+    }
+   ],
+   "share_head": "Guwahati to Kaziranga",
+   "summary": "Afternoon safari"
+  },
+  {
+   "date": "2026-12-23",
+   "region": "arun",
+   "head": "Kaziranga to Tenga Valley",
+   "start": "06:45",
+   "first": {
+    "place": "Leave hotel, Kaziranga"
+   },
+   "stops": [
+    {
+     "place": "Kaziranga early morning jeep safari",
+     "note": "Report at the gate, ride about 07:30 to 09:30",
+     "km": 2.0,
+     "minutes": 10,
+     "stay": 155,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Kaziranga",
+     "note": "Breakfast and check out",
+     "km": 2.0,
+     "minutes": 10,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Lunch, Tezpur",
+     "km": 76.0,
+     "speed": 45,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Bhalukpong check gate",
+     "note": "Inner Line Permits are checked here",
+     "km": 61.5,
+     "speed": 42,
+     "stay": 15,
+     "buffer": 10
+    },
+    {
+     "place": "Hotel, Tenga Valley",
+     "note": "Last two hours are after dark",
+     "km": 91.0,
+     "speed": 28
+    }
+   ],
+   "night": "Tenga Valley",
+   "photos": [
+    {
+     "key": "jeep",
+     "caption": "Jeep safari, Kaziranga"
+    }
+   ],
+   "share_head": "Kaziranga to Tenga Valley",
+   "summary": "Early morning jeep safari, then the drive into Arunachal"
+  },
+  {
+   "date": "2026-12-24",
+   "region": "arun",
+   "head": "Tenga Valley to Tawang",
+   "start": "05:00",
+   "first": {
+    "place": "Leave hotel, Tenga Valley"
+   },
+   "stops": [
+    {
+     "place": "Bomdila Monastery",
+     "note": "Moved here from 23 Dec · it is on today's road",
+     "km": 22.7,
+     "speed": 27,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Breakfast, Dirang",
+     "km": 41.7,
+     "speed": 28,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Sela Pass",
+     "note": "4,170 m · the gate and viewpoint",
+     "km": 61.3,
+     "speed": 27,
+     "stay": 20,
+     "buffer": 10
+    },
+    {
+     "place": "Sela Lake",
+     "km": 0.5,
+     "minutes": 5,
+     "stay": 20,
+     "buffer": 10
+    },
+    {
+     "place": "Jaswant Garh",
+     "note": "Tea at the army canteen",
+     "km": 21.0,
+     "approx": true,
+     "speed": 26,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Nuranang Falls",
+     "km": 19.0,
+     "approx": true,
+     "speed": 26,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Tawang",
+     "km": 38.0,
+     "approx": true,
+     "speed": 26
+    }
+   ],
+   "night": "Tawang",
+   "photos": [
+    {
+     "key": "bomdila",
+     "caption": "Bomdila Monastery"
+    },
+    {
+     "key": "sela",
+     "caption": "Sela Lake"
+    },
+    {
+     "key": "nuranang",
+     "caption": "Nuranang Falls"
+    }
+   ],
+   "share_head": "Tenga Valley to Tawang",
+   "summary": "Bomdila Monastery · Sela Pass and Lake · Jaswant Garh · Nuranang Falls"
+  },
+  {
+   "date": "2026-12-25",
+   "region": "arun",
+   "head": "Tawang",
+   "start": "09:00",
+   "first": {
+    "place": "Leave hotel, Tawang",
+    "note": "Arrange tomorrow's Bum La permit today"
+   },
+   "stops": [
+    {
+     "place": "Tawang Monastery",
+     "km": 3.6,
+     "minutes": 15,
+     "stay": 90,
+     "buffer": 20
+    },
+    {
+     "place": "Giant Buddha Statue",
+     "km": 3.2,
+     "minutes": 15,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Lunch, Tawang town",
+     "km": 1.0,
+     "minutes": 5,
+     "stay": 60,
+     "buffer": 15
+    },
+    {
+     "place": "Urgelling Monastery",
+     "km": 5.0,
+     "minutes": 20,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Tawang Old Market",
+     "km": 3.1,
+     "minutes": 15,
+     "stay": 75,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Tawang",
+     "km": 1.0,
+     "minutes": 5
+    }
+   ],
+   "night": "Tawang",
+   "photos": [
+    {
+     "key": "tawang",
+     "caption": "Tawang Monastery"
+    },
+    {
+     "key": "dukhang",
+     "caption": "Prayer hall, Tawang Monastery",
+     "extra": true
+    },
+    {
+     "key": "buddha",
+     "caption": "Giant Buddha Statue"
+    }
+   ],
+   "share_head": "Tawang",
+   "summary": "Tawang Monastery · Giant Buddha · Urgelling Monastery · Old Market"
+  },
+  {
+   "date": "2026-12-26",
+   "region": "arun",
+   "head": "Bum La and the high lakes",
+   "start": "07:00",
+   "first": {
+    "place": "Leave hotel, Tawang",
+    "note": "Local taxi and permit needed"
+   },
+   "stops": [
+    {
+     "place": "Bum La Pass",
+     "note": "About 4,600 m · can be shut by snow in December",
+     "km": 37.0,
+     "approx": true,
+     "speed": 20,
+     "stay": 45,
+     "buffer": 20
+    },
+    {
+     "place": "Sangetsar (Madhuri) Lake",
+     "km": 18.0,
+     "approx": true,
+     "speed": 20,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "PT Tso Lake",
+     "note": "On the road back",
+     "km": 15.1,
+     "speed": 20,
+     "stay": 20,
+     "buffer": 10
+    },
+    {
+     "place": "Hotel, Tawang",
+     "note": "Late lunch in town",
+     "km": 18.3,
+     "speed": 22
+    }
+   ],
+   "night": "Tawang",
+   "photos": [
+    {
+     "key": "bumla",
+     "caption": "Near Bum La Pass"
+    },
+    {
+     "key": "sangetsar",
+     "caption": "Sangetsar Lake"
+    },
+    {
+     "key": "pttso",
+     "caption": "PT Tso Lake",
+     "extra": true
+    }
+   ],
+   "share_head": "Bum La and the high lakes",
+   "summary": "Bum La Pass · Sangetsar Lake · PT Tso Lake, if the road is open"
+  },
+  {
+   "date": "2026-12-27",
+   "region": "arun",
+   "head": "Tawang to Tenga Valley",
+   "start": "06:00",
+   "first": {
+    "place": "Leave hotel, Tawang"
+   },
+   "stops": [
+    {
+     "place": "Tea stop, Sela Pass",
+     "km": 78.0,
+     "approx": true,
+     "speed": 26,
+     "stay": 20,
+     "buffer": 10
+    },
+    {
+     "place": "Thupsung Dhargye Ling Monastery",
+     "km": 61.3,
+     "speed": 27,
+     "stay": 40,
+     "buffer": 15
+    },
+    {
+     "place": "Dirang · lunch in town",
+     "km": 1.1,
+     "minutes": 5,
+     "stay": 50,
+     "buffer": 15
+    },
+    {
+     "place": "Sangti Valley",
+     "km": 7.4,
+     "speed": 18,
+     "stay": 60,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Tenga Valley",
+     "km": 62.0,
+     "speed": 28
+    }
+   ],
+   "night": "Tenga Valley",
+   "photos": [
+    {
+     "key": "dirang",
+     "caption": "Thupsung Dhargye Ling, Dirang"
+    },
+    {
+     "key": "sangti",
+     "caption": "Sangti Valley"
+    }
+   ],
+   "share_head": "Tawang to Tenga Valley",
+   "summary": "Dirang · Thupsung Dhargye Ling Monastery · Sangti Valley"
+  },
+  {
+   "date": "2026-12-28",
+   "region": "assam",
+   "head": "Tenga Valley to Guwahati",
+   "start": "06:30",
+   "first": {
+    "place": "Leave hotel, Tenga Valley",
+    "note": "By the Kalaktang and Udalguri road, about 245 km · via Tezpur is about 330 km"
+   },
+   "stops": [
+    {
+     "place": "Breakfast stop in the hills",
+     "km": 75.0,
+     "approx": true,
+     "speed": 28,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Lunch stop in the plains",
+     "km": 95.0,
+     "approx": true,
+     "speed": 35,
+     "stay": 45,
+     "buffer": 15
+    },
+    {
+     "place": "Hotel, Guwahati",
+     "note": "Check in",
+     "km": 72.0,
+     "approx": true,
+     "speed": 40,
+     "stay": 30,
+     "buffer": 15
+    },
+    {
+     "place": "Local sightseeing",
+     "km": 3.0,
+     "minutes": 15,
+     "stay": 90,
+     "buffer": 15,
+     "optional": true
+    },
+    {
+     "place": "Hotel, Guwahati",
+     "km": 3.0,
+     "minutes": 15
+    }
+   ],
+   "night": "Guwahati",
+   "photos": [
+    {
+     "key": "sunset",
+     "caption": "Brahmaputra at sunset, Guwahati"
+    }
+   ],
+   "share_head": "Tenga Valley to Guwahati",
+   "summary": "The long drive back · evening in Guwahati"
+  },
+  {
+   "date": "2026-12-29",
+   "region": "assam",
+   "head": "Guwahati to Hyderabad",
+   "start": "08:00",
+   "first": {
+    "place": "Leave hotel, Guwahati"
+   },
+   "stops": [
+    {
+     "place": "Guwahati airport, Terminal 2",
+     "note": "Bag drop, security and boarding",
+     "km": 27.0,
+     "approx": true,
+     "speed": 27,
+     "stay": 120,
+     "buffer": 20
+    }
+   ],
+   "last": {
+    "time": "11:20",
+    "text": "Flight 6E 565 takes off",
+    "note": "Lands in Hyderabad 14:20",
+    "icon": "plane"
+   },
+   "share_end": "Hyderabad",
+   "photos": [],
+   "share_head": "Fly home to Hyderabad",
+   "summary": "Flight 6E 565 at 11:20"
+  }
+ ]
+}
